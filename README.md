@@ -12,7 +12,7 @@
 
 My background is in **Industrial Engineering**, and I'm a data analyst by trade. The question I bring from it is simple: where do time, cost and quality leak? I ask it about small businesses.
 
-I'm a founder of **[ADFA STONES](https://adfastones.com)**, a two-person studio in Indonesia that I run with [Adam Mucoffa](https://github.com/Avalon2222). We make websites, AI chatbots, dashboards and automations sized for businesses with five employees rather than five hundred. I find the leak, shape the offer around real numbers and make sure each launch reaches the people it was built for.
+I'm a founder of **[ADFA STONES](https://adfastones.com)**, a two-person studio in Indonesia that I run with [Adam Mucoffa](https://github.com/Avalon2222). We make websites, AI chatbots, dashboards and automations for small businesses. I find the leak, shape the offer around real numbers and make sure each launch reaches the people it was built for.
 
 ## Seven wastes, answered in software
 
